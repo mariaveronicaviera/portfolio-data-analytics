@@ -1,5 +1,9 @@
 # Análisis del mercado inmobiliario – Comunidad de Madrid
 
+## Dashboard
+
+![Dashboard del mercado inmobiliario de Madrid](Imagen_mercado_inmobiliario_madrid.png)
+
 ## Descripción del proyecto
 
 Proyecto de análisis y visualización de datos inmobiliarios de la Comunidad de Madrid mediante Tableau.

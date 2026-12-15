@@ -1,5 +1,7 @@
 # World Population Analysis
 
+![World Population Dashboard](./Dashboard_Poblacion_Mundial.png)
+
 Interactive Tableau dashboard and storytelling exploring:
 
 - Population aging by country.
